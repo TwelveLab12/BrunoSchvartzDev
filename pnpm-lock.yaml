@@ -173,8 +173,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource/instrument-sans':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/instrument-serif':
         specifier: ^5.3.1
         version: 5.3.1
@@ -422,8 +422,8 @@ packages:
   '@fontsource/ibm-plex-sans@5.3.1':
     resolution: {integrity: sha512-hoPG0UApEs3Ih291ylTaf0nRsX8XJOC6xixDJrjyycEUtsNaEG7u4d2YSljBtxfeMtyBJYITGZXq2ssa1J4nQA==}
 
-  '@fontsource/instrument-sans@5.3.1':
-    resolution: {integrity: sha512-7hsh0pFGn3jEAUkN5cxGUurdRQiUr/6RTdDbLMVpSk7Xj5gNnp2U81cwghtlzsb7cUJhZB5/ahVDzJhthaZcvg==}
+  '@fontsource/instrument-sans@6.0.0':
+    resolution: {integrity: sha512-5It9zpRdEV/Wajl2mVsX9aJtpxNJYbAnfTycJk6/I5lpE+V14A8ms9BLRYH9QgHUR2zXyCyP/WUrnkBylkKbtQ==}
 
   '@fontsource/instrument-serif@5.3.1':
     resolution: {integrity: sha512-Z1xRLMeqGfl774ebhwMG7LeOjheQVb/y8vonL7stYirkT/tKA506JJr2Pa0gwHBaiYMMf6CN+cw9bpPhBKdhHQ==}
@@ -3104,7 +3104,7 @@ snapshots:
 
   '@fontsource/ibm-plex-sans@5.3.1': {}
 
-  '@fontsource/instrument-sans@5.3.1': {}
+  '@fontsource/instrument-sans@6.0.0': {}
 
   '@fontsource/instrument-serif@5.3.1': {}
 
